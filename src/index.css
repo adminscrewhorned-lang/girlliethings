@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --color-brand-pink: #FF3D81;
+  --color-brand-soft: #FFF0F5;
+  --color-brand-black: #0A0A0A;
+  
+  --shadow-brutalist: 4px 4px 0px 0px #0A0A0A;
+  --shadow-brutalist-lg: 8px 8px 0px 0px #0A0A0A;
+  --shadow-brutalist-pink: 4px 4px 0px 0px #FF3D81;
+  --shadow-brutalist-pink-lg: 8px 8px 0px 0px #FF3D81;
+}
+
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 32px 0 rgba(255, 61, 129, 0.05);
+}
+
+@utility glass-panel-dark {
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+@utility glass-panel-pink {
+  background: rgba(255, 240, 245, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 61, 129, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(255, 61, 129, 0.08);
+}
+
+@utility text-stroke {
+  -webkit-text-stroke: 1.5px #0A0A0A;
+  color: transparent;
+}
+
+@utility text-stroke-white {
+  -webkit-text-stroke: 1.5px #FFFFFF;
+  color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF;
+  color: #0A0A0A;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #0A0A0A;
+  border: 2px solid #FFF0F5;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF3D81;
+}
+
+/* Animations and extra tweaks */
+@keyframes continuous-float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(0.5deg);
+  }
+}
+
+.animate-float {
+  animation: continuous-float 5s ease-in-out infinite;
+}
+
+@keyframes slow-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: slow-marquee 25s linear infinite;
+}
+
