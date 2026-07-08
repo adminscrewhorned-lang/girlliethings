@@ -2,6 +2,8 @@ import React, { useState, useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowRight, Sparkles } from "lucide-react";
 
+import heroLingerieImg from "../assets/images/hero_lingerie_1783533868835.jpg";
+
 interface HeroProps {
   onShopClick: () => void;
   onSizeGuideToggle: () => void;
@@ -145,7 +147,7 @@ export default function Hero({ onShopClick, onSizeGuideToggle }: HeroProps) {
               }}
             >
               <img
-                src="/src/assets/images/hero_lingerie_1783533868835.jpg"
+                src={heroLingerieImg}
                 alt="Girllie Things Luxury Silk Slip Editorial"
                 className="w-full h-full object-cover select-none pointer-events-none transition-transform duration-700 hover:scale-105"
                 referrerPolicy="no-referrer"

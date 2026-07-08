@@ -1,3 +1,6 @@
+import categoryLaceImg from "./assets/images/category_lace_1783533892512.jpg";
+import categorySilkImg from "./assets/images/category_silk_1783533911589.jpg";
+
 export interface ProductColor {
   name: string;
   hex: string;
@@ -39,14 +42,14 @@ export const CATEGORIES: Category[] = [
     id: "lace",
     name: "Bespoke Lace",
     tagline: "Floral French lace hand-crafted with architectural precision.",
-    image: "/src/assets/images/category_lace_1783533892512.jpg",
+    image: categoryLaceImg,
     count: 14,
   },
   {
     id: "silk",
     name: "Liquid Silk",
     tagline: "Pure 22-Momme Mulberry silk that drapes like fluid gold.",
-    image: "/src/assets/images/category_silk_1783533911589.jpg",
+    image: categorySilkImg,
     count: 8,
   },
   {
@@ -73,7 +76,7 @@ export const PRODUCTS: Product[] = [
     price: 78,
     rating: 4.9,
     reviewsCount: 124,
-    image: "/src/assets/images/category_lace_1783533892512.jpg",
+    image: categoryLaceImg,
     description: "Designed with meticulously hand-cut floral French lace, adjustable satin shoulder straps, and a soft elastic support band. Sheer unlined cups provide a beautiful natural lift and an effortless aesthetic.",
     features: [
       "Unlined, ultra-sheer lace cups",
@@ -94,7 +97,7 @@ export const PRODUCTS: Product[] = [
     price: 145,
     rating: 4.8,
     reviewsCount: 86,
-    image: "/src/assets/images/category_silk_1783533911589.jpg",
+    image: categorySilkImg,
     description: "Indulge in 100% heavyweight Mulberry silk. This exquisite camisole and fluid high-waisted shorts set features adjustable criss-cross straps, raw scallops, and a relaxed luxury fit.",
     features: [
       "100% Premium 22-Momme Mulberry Silk",
